@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>贪吃蛇游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>贪吃蛇游戏</h1>
+        <div class="game-info">
+            <div class="score-container">分数: <span id="score">0</span></div>
+            <div class="speed-container">
+                <label for="speed">速度:</label>
+                <input type="range" id="speed" min="1" max="10" value="5" class="speed-slider">
+                <span id="speed-value">5</span>
+            </div>
+        </div>
+        <div class="game-controls">
+            <button id="start-btn">开始</button>
+            <button id="pause-btn" disabled>暂停</button>
+            <button id="reset-btn">重置</button>
+        </div>
+        <canvas id="game-board" width="400" height="400"></canvas>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
